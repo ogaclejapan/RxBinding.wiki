@@ -1,6 +1,6 @@
 Welcome to the RxBinding wiki!
 
-### Class
+### Class Overview
 
 * [Rx&lt;T&gt;](https://github.com/ogaclejapan/RxBinding/wiki/Rx)
 * [RxProperty&lt;E&gt;](https://github.com/ogaclejapan/RxBinding/wiki/RxProperty)
