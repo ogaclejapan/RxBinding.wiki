@@ -46,7 +46,7 @@ onNameChanged.bind(onOtherNameChanged);
 
 onOtherNameChanged.post("rxbinding");
 //If subscribe to the Observable<T> will be notified of the post value.
-//onNameChanged.asObservable().subscribe(action) -> "ogaclejapan"
+//onNameChanged.asObservable().subscribe(action) -> "rxbinding"
 
 onOtherNameChanged.bind(Observable.just("github"));
 //If subscribe to the Observable<T> will be notified of the post value.
